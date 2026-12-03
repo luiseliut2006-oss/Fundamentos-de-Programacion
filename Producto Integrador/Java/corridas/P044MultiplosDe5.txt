@@ -1,0 +1,5 @@
+Corrida de P044MultiplosDe5 (java)
+========================================
+Numero: 23
+
+Cantidad: 4

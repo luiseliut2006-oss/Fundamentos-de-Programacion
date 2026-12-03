@@ -1,0 +1,6 @@
+Corrida de p042_cantidad_en_rango (rust)
+========================================
+Num. Inicial: 3
+Num. Final: 10
+
+Cantidad: 6

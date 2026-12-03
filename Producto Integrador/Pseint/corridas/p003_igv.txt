@@ -1,0 +1,6 @@
+Corrida de p003_igv (pseint)
+========================================
+Valor de venta: 100
+
+IGV: 19
+Precio de venta: 119

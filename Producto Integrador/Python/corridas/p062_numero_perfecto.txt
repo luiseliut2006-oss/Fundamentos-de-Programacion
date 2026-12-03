@@ -1,0 +1,5 @@
+Corrida de p062_numero_perfecto (python)
+========================================
+Numero: 28
+
+Resultado: PERFECTO

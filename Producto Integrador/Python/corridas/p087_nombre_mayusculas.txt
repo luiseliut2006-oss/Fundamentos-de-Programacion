@@ -1,0 +1,6 @@
+Corrida de p087_nombre_mayusculas (python)
+========================================
+Nombre: Ricardo
+Apellido: Marcelo
+
+Nombre y Apellido: RICARDO, MARCELO

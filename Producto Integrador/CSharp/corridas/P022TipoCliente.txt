@@ -1,0 +1,8 @@
+Corrida de P022TipoCliente (csharp)
+========================================
+Monto de compra: 1000
+Tipo de cliente: G
+Forma de pago: C
+
+DESCUENTO 15%: 150
+Total a pagar: 850

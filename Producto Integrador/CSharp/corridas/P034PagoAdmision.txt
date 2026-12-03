@@ -1,0 +1,6 @@
+Corrida de P034PagoAdmision (csharp)
+========================================
+Colegio: P
+Nivel: B
+
+Monto a pagar: 300

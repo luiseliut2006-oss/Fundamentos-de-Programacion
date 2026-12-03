@@ -1,0 +1,7 @@
+Corrida de p016_mayor_de_tres (rust)
+========================================
+Numero 1: 4
+Numero 2: 19
+Numero 3: 11
+
+Mayor: 19

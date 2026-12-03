@@ -1,0 +1,18 @@
+Corrida de p079_suma_columnas (pseint)
+========================================
+Numero (1,1): 1
+Numero (1,2): 2
+Numero (1,3): 3
+Numero (2,1): 4
+Numero (2,2): 5
+Numero (2,3): 6
+Numero (3,1): 7
+Numero (3,2): 8
+Numero (3,3): 9
+Numero (4,1): 10
+Numero (4,2): 11
+Numero (4,3): 12
+
+Suma Col. 1: 22
+Suma Col. 2: 26
+Suma Col. 3: 30

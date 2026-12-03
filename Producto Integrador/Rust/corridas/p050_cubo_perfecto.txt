@@ -1,0 +1,5 @@
+Corrida de p050_cubo_perfecto (rust)
+========================================
+Numero: 153
+
+Resultado: CUBO PERFECTO

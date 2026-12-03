@@ -1,0 +1,5 @@
+Corrida de p041_suma_n_mientras (python)
+========================================
+Numero: 10
+
+Suma: 55

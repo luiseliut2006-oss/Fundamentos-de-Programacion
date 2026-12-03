@@ -1,0 +1,7 @@
+Corrida de P010ConvertirSegundos (csharp)
+========================================
+Tiempo en segundos: 3725
+
+Hora: 1
+Minuto: 2
+Segundo: 5

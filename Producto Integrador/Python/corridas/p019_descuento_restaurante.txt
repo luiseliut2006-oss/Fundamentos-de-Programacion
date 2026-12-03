@@ -1,0 +1,7 @@
+Corrida de p019_descuento_restaurante (python)
+========================================
+Consumo: 150
+
+Monto descuento: 30.0
+Impuesto IGV: 22.8
+Importe a pagar: 142.8

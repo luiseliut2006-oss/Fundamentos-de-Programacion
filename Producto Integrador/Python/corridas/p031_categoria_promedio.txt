@@ -1,0 +1,5 @@
+Corrida de p031_categoria_promedio (python)
+========================================
+Promedio: 16
+
+Categoria: BUENO

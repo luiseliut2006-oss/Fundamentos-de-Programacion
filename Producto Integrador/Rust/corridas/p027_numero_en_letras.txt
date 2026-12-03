@@ -1,0 +1,5 @@
+Corrida de p027_numero_en_letras (rust)
+========================================
+Numero: 7
+
+Letra: SIETE

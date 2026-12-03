@@ -1,0 +1,9 @@
+Corrida de P025SiguienteSegundo (java)
+========================================
+Hora: 23
+Minuto: 59
+Segundo: 59
+
+Hora: 0
+Minuto: 0
+Segundo: 0

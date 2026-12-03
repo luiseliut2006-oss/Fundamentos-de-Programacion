@@ -1,0 +1,6 @@
+Corrida de P005Radicacion (java)
+========================================
+a: 27
+n: 3
+
+Radicacion: 3

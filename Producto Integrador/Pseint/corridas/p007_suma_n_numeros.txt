@@ -1,0 +1,5 @@
+Corrida de p007_suma_n_numeros (pseint)
+========================================
+Numero: 10
+
+Suma: 55

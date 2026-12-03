@@ -1,0 +1,7 @@
+Corrida de p051_division_restas (pseint)
+========================================
+Numerador: 3989
+Denominador: 1247
+
+Cociente: 3
+Residuo: 248

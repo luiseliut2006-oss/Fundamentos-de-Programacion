@@ -1,0 +1,7 @@
+Corrida de p020_descuento_escala (rust)
+========================================
+Consumo: 250
+
+Monto descuento: 75.00
+Impuesto IGV: 33.25
+Importe a pagar: 208.25

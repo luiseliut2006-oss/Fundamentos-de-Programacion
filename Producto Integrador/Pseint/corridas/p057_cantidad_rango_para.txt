@@ -1,0 +1,6 @@
+Corrida de p057_cantidad_rango_para (pseint)
+========================================
+Num. Inicial: 3
+Num. Final: 10
+
+Cantidad: 6

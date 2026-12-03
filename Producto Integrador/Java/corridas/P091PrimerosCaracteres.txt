@@ -1,0 +1,6 @@
+Corrida de P091PrimerosCaracteres (java)
+========================================
+Nombre: Ricardo
+Cantidad: 3
+
+Respuesta: Ric

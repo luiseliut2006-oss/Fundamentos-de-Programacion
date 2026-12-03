@@ -1,0 +1,6 @@
+Corrida de p093_repeticiones_letra (python)
+========================================
+Frase: la casa de la abuela
+Letra: a
+
+Cantidad: 6

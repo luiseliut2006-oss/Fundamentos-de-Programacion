@@ -1,0 +1,5 @@
+Corrida de P006Inverso5Digitos (csharp)
+========================================
+Numero: 12345
+
+Inverso: 54321

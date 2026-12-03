@@ -1,0 +1,7 @@
+Corrida de p066_multiplos_de_m (python)
+========================================
+Num. Inicial: 1
+Num. Final: 20
+Num. Multiplo: 3
+
+Cantidad: 6

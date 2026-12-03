@@ -1,0 +1,5 @@
+Corrida de P017DobleTriple (java)
+========================================
+Numero: 5
+
+Resultado: 10

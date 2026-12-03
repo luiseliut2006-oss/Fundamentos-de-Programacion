@@ -1,0 +1,6 @@
+Corrida de p054_numero_base (python)
+========================================
+Numero: 1234
+Base: 5
+
+Resultado: BASE CORRECTA

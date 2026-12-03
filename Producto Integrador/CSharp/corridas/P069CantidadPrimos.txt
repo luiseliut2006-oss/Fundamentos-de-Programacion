@@ -1,0 +1,5 @@
+Corrida de P069CantidadPrimos (csharp)
+========================================
+Numero: 20
+
+Cantidad: 8

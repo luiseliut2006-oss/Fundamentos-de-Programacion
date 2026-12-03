@@ -1,0 +1,8 @@
+Corrida de P008InteresCompuesto (csharp)
+========================================
+Capital: 1000
+Tasa de interes: 10
+Tiempo: 2
+
+Interes: 210
+Monto: 1210

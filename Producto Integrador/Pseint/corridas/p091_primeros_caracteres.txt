@@ -1,0 +1,6 @@
+Corrida de p091_primeros_caracteres (pseint)
+========================================
+Nombre: Ricardo
+Cantidad: 3
+
+Respuesta: Ric

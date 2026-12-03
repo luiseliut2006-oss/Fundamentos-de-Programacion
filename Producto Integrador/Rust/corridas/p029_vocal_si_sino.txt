@@ -1,0 +1,5 @@
+Corrida de p029_vocal_si_sino (rust)
+========================================
+Letra: u
+
+Resultado: ES VOCAL

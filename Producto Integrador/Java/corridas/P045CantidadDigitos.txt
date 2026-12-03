@@ -1,0 +1,5 @@
+Corrida de P045CantidadDigitos (java)
+========================================
+Numero: 98765
+
+Cant. Digitos: 5

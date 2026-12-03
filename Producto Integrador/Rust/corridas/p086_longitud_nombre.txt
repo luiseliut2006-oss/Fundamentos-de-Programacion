@@ -1,0 +1,5 @@
+Corrida de p086_longitud_nombre (rust)
+========================================
+Nombre: Ricardo
+
+Cantidad: 7

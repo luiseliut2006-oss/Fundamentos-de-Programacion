@@ -1,0 +1,5 @@
+Corrida de p092_codigo_nombre (python)
+========================================
+Nombre: RICARDO
+
+Codigo: RCO7

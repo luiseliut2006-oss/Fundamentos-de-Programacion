@@ -1,0 +1,9 @@
+Corrida de P018OrdenAscendente (java)
+========================================
+Numero 1: 9
+Numero 2: 2
+Numero 3: 6
+
+Mayor: 9
+Intermedio: 6
+Menor: 2

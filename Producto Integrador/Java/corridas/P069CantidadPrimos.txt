@@ -1,0 +1,5 @@
+Corrida de P069CantidadPrimos (java)
+========================================
+Numero: 20
+
+Cantidad: 8

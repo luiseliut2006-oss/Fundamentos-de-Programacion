@@ -1,0 +1,17 @@
+Corrida de P076ComunesAenB (java)
+========================================
+Arreglo A
+==========
+Numero 1: 1
+Numero 2: 2
+Numero 3: 3
+Numero 4: 4
+
+Arreglo B
+==========
+Numero 1: 3
+Numero 2: 4
+Numero 3: 5
+Numero 4: 6
+
+Cantidad: 2

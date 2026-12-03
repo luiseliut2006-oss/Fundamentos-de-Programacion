@@ -1,0 +1,5 @@
+Corrida de p012_positivo_negativo (rust)
+========================================
+Numero: -4
+
+Resultado: NEGATIVO

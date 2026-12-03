@@ -1,0 +1,5 @@
+Corrida de P021TipoClima (csharp)
+========================================
+Temperatura: 25
+
+Clima: CALOR

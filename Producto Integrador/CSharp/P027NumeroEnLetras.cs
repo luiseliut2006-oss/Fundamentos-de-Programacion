@@ -1,0 +1,32 @@
+// Problema 27
+// Digito en letras.
+using System;
+
+class P027NumeroEnLetras
+{
+    static void Main()
+    {
+        int n;
+        string l = "";
+
+        Console.Write("Numero: ");
+        n = int.Parse(Console.ReadLine());
+
+        switch (n)
+        {
+            case 0: l = "CERO"; break;
+            case 1: l = "UNO"; break;
+            case 2: l = "DOS"; break;
+            case 3: l = "TRES"; break;
+            case 4: l = "CUATRO"; break;
+            case 5: l = "CINCO"; break;
+            case 6: l = "SEIS"; break;
+            case 7: l = "SIETE"; break;
+            case 8: l = "OCHO"; break;
+            case 9: l = "NUEVE"; break;
+        }
+
+        Console.WriteLine();
+        Console.WriteLine("Letra: " + l);
+    }
+}

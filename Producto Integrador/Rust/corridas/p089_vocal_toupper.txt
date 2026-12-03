@@ -1,0 +1,5 @@
+Corrida de p089_vocal_toupper (rust)
+========================================
+Letra: o
+
+Respuesta: ES VOCAL

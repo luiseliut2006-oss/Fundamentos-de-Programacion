@@ -1,0 +1,5 @@
+Corrida de p047_digito_mayor (python)
+========================================
+Numero: 47291
+
+Digito mayor: 9

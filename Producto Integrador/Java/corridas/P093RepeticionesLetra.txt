@@ -1,0 +1,6 @@
+Corrida de P093RepeticionesLetra (java)
+========================================
+Frase: la casa de la abuela
+Letra: a
+
+Cantidad: 6

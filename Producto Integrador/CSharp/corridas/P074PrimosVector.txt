@@ -1,0 +1,9 @@
+Corrida de P074PrimosVector (csharp)
+========================================
+Numero 1: 2
+Numero 2: 9
+Numero 3: 11
+Numero 4: 15
+Numero 5: 17
+
+Cantidad: 3

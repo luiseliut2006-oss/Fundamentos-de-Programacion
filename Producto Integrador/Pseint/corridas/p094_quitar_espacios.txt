@@ -1,0 +1,5 @@
+Corrida de p094_quitar_espacios (pseint)
+========================================
+Frase: hola como estas
+
+Frase sin espacios: holacomoestas

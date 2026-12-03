@@ -1,0 +1,5 @@
+Corrida de p040_numeros_romanos (rust)
+========================================
+Numero: 1994
+
+Romano: MCMXCIV

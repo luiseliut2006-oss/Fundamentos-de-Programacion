@@ -1,0 +1,5 @@
+Corrida de p090_letra_numero_simbolo (rust)
+========================================
+Caracter: #
+
+Resultado: ES SIMBOLO

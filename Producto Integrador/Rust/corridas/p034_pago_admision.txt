@@ -1,0 +1,6 @@
+Corrida de p034_pago_admision (rust)
+========================================
+Colegio: P
+Nivel: B
+
+Monto a pagar: 300

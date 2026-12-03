@@ -1,0 +1,7 @@
+Corrida de P037Dados (csharp)
+========================================
+Dado 1: 6
+Dado 2: 3
+Dado 3: 6
+
+Premio: PLATA

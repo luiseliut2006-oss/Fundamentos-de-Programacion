@@ -1,0 +1,5 @@
+Corrida de P089VocalToupper (csharp)
+========================================
+Letra: o
+
+Respuesta: ES VOCAL

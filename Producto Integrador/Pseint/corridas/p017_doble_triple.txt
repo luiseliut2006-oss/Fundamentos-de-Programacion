@@ -1,0 +1,5 @@
+Corrida de p017_doble_triple (pseint)
+========================================
+Numero: 5
+
+Resultado: 10

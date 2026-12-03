@@ -1,0 +1,6 @@
+Corrida de P096FuncionSumar (csharp)
+========================================
+Numero 1: 15
+Numero 2: 27
+
+Suma: 42

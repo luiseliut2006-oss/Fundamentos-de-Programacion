@@ -1,0 +1,6 @@
+Corrida de p055_cambio_base (python)
+========================================
+Numero Base 10: 10
+Convertir a base: 2
+
+Resultado: 101

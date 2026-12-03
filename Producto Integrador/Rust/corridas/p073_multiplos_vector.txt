@@ -1,0 +1,10 @@
+Corrida de p073_multiplos_vector (rust)
+========================================
+Numero 1: 10
+Numero 2: 15
+Numero 3: 7
+Numero 4: 20
+Numero 5: 9
+Divisor: 5
+
+Cantidad: 3

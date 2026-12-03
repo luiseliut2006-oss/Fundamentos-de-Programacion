@@ -1,0 +1,6 @@
+Corrida de p096_funcion_sumar (pseint)
+========================================
+Numero 1: 15
+Numero 2: 27
+
+Suma: 42

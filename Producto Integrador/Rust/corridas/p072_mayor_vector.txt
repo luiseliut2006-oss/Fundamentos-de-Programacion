@@ -1,0 +1,9 @@
+Corrida de p072_mayor_vector (rust)
+========================================
+Numero 1: 4
+Numero 2: 19
+Numero 3: 7
+Numero 4: 2
+Numero 5: 11
+
+Mayor: 19

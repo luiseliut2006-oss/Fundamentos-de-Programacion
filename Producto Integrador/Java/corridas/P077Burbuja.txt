@@ -1,0 +1,12 @@
+Corrida de P077Burbuja (java)
+========================================
+Numero 1: 9
+Numero 2: 3
+Numero 3: 7
+Numero 4: 1
+
+Ordenado
+Numero 1: 1
+Numero 2: 3
+Numero 3: 7
+Numero 4: 9

@@ -1,0 +1,5 @@
+Corrida de p021_tipo_clima (rust)
+========================================
+Temperatura: 25
+
+Clima: CALOR

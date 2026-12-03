@@ -1,0 +1,5 @@
+Corrida de P052Capicua (csharp)
+========================================
+Numero: 12321
+
+Resultado: ES CAPICUA

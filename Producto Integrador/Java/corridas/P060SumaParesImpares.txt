@@ -1,0 +1,6 @@
+Corrida de P060SumaParesImpares (java)
+========================================
+Numero: 10
+
+Suma pares: 30
+Suma impares: 25

@@ -1,0 +1,13 @@
+Corrida de p075_busqueda_secuencial (pseint)
+========================================
+Numero 1: 5
+Numero 2: 8
+Numero 3: 2
+Numero 4: 9
+Numero 5: 4
+Numero 6: 7
+Numero 7: 1
+Numero a buscar: 9
+
+Respuesta: EXISTE
+Posicion: 4

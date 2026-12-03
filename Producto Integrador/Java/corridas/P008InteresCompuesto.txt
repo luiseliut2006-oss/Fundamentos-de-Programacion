@@ -1,0 +1,8 @@
+Corrida de P008InteresCompuesto (java)
+========================================
+Capital: 1000
+Tasa de interes: 10
+Tiempo: 2
+
+Interes: 210.0
+Monto: 1210.0

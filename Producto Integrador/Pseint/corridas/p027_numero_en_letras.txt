@@ -1,0 +1,5 @@
+Corrida de p027_numero_en_letras (pseint)
+========================================
+Numero: 7
+
+Letra: SIETE

@@ -1,0 +1,5 @@
+Corrida de P098ProcedimientoParImpar (csharp)
+========================================
+Numero: 7
+
+Resultado: IMPAR

@@ -1,0 +1,7 @@
+Corrida de P065PositivosNegativos (java)
+========================================
+Num. Inicial: -3
+Num. Final: 4
+
+Cant. Positivo: 4
+Cant. Negativo: 3

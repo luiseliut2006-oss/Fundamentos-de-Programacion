@@ -1,0 +1,5 @@
+Corrida de p015_par_impar (python)
+========================================
+Numero: 7
+
+Resultado: IMPAR

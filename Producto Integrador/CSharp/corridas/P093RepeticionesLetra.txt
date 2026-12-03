@@ -1,0 +1,6 @@
+Corrida de P093RepeticionesLetra (csharp)
+========================================
+Frase: la casa de la abuela
+Letra: a
+
+Cantidad: 6

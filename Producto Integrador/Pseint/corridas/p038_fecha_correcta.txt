@@ -1,0 +1,7 @@
+Corrida de p038_fecha_correcta (pseint)
+========================================
+Dia: 29
+Mes: 2
+Año: 2023
+
+Respuesta: INCORRECTO

@@ -1,0 +1,6 @@
+Corrida de p023_ecuacion_primer_grado (python)
+========================================
+a: 4
+b: 8
+
+x: -2.0

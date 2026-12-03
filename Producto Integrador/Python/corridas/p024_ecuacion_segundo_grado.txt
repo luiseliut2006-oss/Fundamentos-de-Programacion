@@ -1,0 +1,8 @@
+Corrida de p024_ecuacion_segundo_grado (python)
+========================================
+a: 1
+b: -5
+c: 6
+
+x1: 3.0
+x2: 2.0

@@ -1,0 +1,5 @@
+Corrida de P092CodigoNombre (java)
+========================================
+Nombre: RICARDO
+
+Codigo: RCO7

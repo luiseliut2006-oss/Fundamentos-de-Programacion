@@ -1,0 +1,5 @@
+Corrida de P099FuncionDigitos (csharp)
+========================================
+Numero: 98765
+
+Cant. Digitos: 5

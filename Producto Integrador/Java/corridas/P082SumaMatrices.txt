@@ -1,0 +1,22 @@
+Corrida de P082SumaMatrices (java)
+========================================
+Arreglo A:
+===========
+Numero (0,0): 1
+Numero (0,1): 2
+Numero (1,0): 3
+Numero (1,1): 4
+
+Arreglo B:
+===========
+Numero (0,0): 5
+Numero (0,1): 6
+Numero (1,0): 7
+Numero (1,1): 8
+
+Arreglo C:
+===========
+Numero (0,0): 6
+Numero (0,1): 8
+Numero (1,0): 10
+Numero (1,1): 12

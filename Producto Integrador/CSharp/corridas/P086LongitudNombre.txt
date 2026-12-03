@@ -1,0 +1,5 @@
+Corrida de P086LongitudNombre (csharp)
+========================================
+Nombre: Ricardo
+
+Cantidad: 7

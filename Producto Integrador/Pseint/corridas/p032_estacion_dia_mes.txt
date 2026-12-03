@@ -1,0 +1,6 @@
+Corrida de p032_estacion_dia_mes (pseint)
+========================================
+Dia: 21
+Mes: 3
+
+Estacion: OTOÑO

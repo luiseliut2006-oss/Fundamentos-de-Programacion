@@ -1,0 +1,5 @@
+Corrida de P040NumerosRomanos (csharp)
+========================================
+Numero: 1994
+
+Romano: MCMXCIV

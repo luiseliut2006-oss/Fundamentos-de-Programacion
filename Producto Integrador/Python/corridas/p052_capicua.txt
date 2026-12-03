@@ -1,0 +1,5 @@
+Corrida de p052_capicua (python)
+========================================
+Numero: 12321
+
+Resultado: ES CAPICUA

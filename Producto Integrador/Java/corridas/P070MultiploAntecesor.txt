@@ -1,0 +1,6 @@
+Corrida de P070MultiploAntecesor (java)
+========================================
+Numero: 21
+Divisor: 3
+
+Respuesta: 18

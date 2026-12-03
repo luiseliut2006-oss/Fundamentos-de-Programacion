@@ -1,0 +1,7 @@
+Corrida de P019DescuentoRestaurante (csharp)
+========================================
+Consumo: 150
+
+Monto descuento: 30
+Impuesto IGV: 22.8
+Importe a pagar: 142.8

@@ -1,0 +1,6 @@
+Corrida de p048_numeros_amigos (pseint)
+========================================
+Numero 1: 220
+Numero 2: 284
+
+Resultado: SON AMIGOS

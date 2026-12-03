@@ -1,0 +1,6 @@
+Corrida de p097_funcion_mayor (pseint)
+========================================
+Numero 1: 8
+Numero 2: 15
+
+Mayor: 15

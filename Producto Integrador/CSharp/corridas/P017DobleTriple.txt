@@ -1,0 +1,5 @@
+Corrida de P017DobleTriple (csharp)
+========================================
+Numero: 5
+
+Resultado: 10

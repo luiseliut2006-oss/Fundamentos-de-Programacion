@@ -1,0 +1,7 @@
+Corrida de p002_cociente_residuo (pseint)
+========================================
+Numero 1: 17
+Numero 2: 5
+
+Cociente: 3
+Residuo: 2

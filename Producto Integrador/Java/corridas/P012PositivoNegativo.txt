@@ -1,0 +1,5 @@
+Corrida de P012PositivoNegativo (java)
+========================================
+Numero: -4
+
+Resultado: NEGATIVO

@@ -1,0 +1,6 @@
+Corrida de p063_amigos_para (rust)
+========================================
+Numero 1: 220
+Numero 2: 284
+
+Resultado: SON AMIGOS

@@ -1,0 +1,6 @@
+Corrida de P003Igv (csharp)
+========================================
+Valor de venta: 100
+
+IGV: 19
+Precio de venta: 119

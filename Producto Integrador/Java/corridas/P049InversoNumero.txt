@@ -1,0 +1,5 @@
+Corrida de P049InversoNumero (java)
+========================================
+Numero: 1234
+
+Inverso: 4321

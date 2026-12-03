@@ -1,0 +1,6 @@
+Corrida de P091PrimerosCaracteres (csharp)
+========================================
+Nombre: Ricardo
+Cantidad: 3
+
+Respuesta: Ric

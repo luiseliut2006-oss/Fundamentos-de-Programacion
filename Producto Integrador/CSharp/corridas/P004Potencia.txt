@@ -1,0 +1,6 @@
+Corrida de P004Potencia (csharp)
+========================================
+a: 2
+n: 10
+
+Potencia: 1024

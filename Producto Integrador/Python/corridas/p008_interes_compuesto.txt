@@ -1,0 +1,8 @@
+Corrida de p008_interes_compuesto (python)
+========================================
+Capital: 1000
+Tasa de interes: 10
+Tiempo: 2
+
+Interes: 210.0
+Monto: 1210.0

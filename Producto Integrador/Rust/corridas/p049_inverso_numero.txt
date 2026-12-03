@@ -1,0 +1,5 @@
+Corrida de p049_inverso_numero (rust)
+========================================
+Numero: 1234
+
+Inverso: 4321

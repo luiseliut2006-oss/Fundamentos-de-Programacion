@@ -1,0 +1,5 @@
+Corrida de P061CuadradoImpares (java)
+========================================
+Numero: 7
+
+Cuadrado: 49

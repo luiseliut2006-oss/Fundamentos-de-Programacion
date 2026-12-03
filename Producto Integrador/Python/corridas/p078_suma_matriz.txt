@@ -1,0 +1,10 @@
+Corrida de p078_suma_matriz (python)
+========================================
+Numero (0,0): 1
+Numero (0,1): 2
+Numero (1,0): 3
+Numero (1,1): 4
+Numero (2,0): 5
+Numero (2,1): 6
+
+Suma: 21

@@ -1,0 +1,6 @@
+Corrida de P063AmigosPara (csharp)
+========================================
+Numero 1: 220
+Numero 2: 284
+
+Resultado: SON AMIGOS

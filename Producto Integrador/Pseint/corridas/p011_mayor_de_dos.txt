@@ -1,0 +1,6 @@
+Corrida de p011_mayor_de_dos (pseint)
+========================================
+Numero 1: 8
+Numero 2: 15
+
+Mayor: 15

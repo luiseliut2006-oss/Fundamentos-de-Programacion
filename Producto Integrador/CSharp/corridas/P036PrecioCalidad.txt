@@ -1,0 +1,6 @@
+Corrida de P036PrecioCalidad (csharp)
+========================================
+Calidad: 2
+Producto: 3
+
+Precio: 3500

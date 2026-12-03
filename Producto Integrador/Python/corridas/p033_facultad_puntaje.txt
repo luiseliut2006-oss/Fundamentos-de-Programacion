@@ -1,0 +1,5 @@
+Corrida de p033_facultad_puntaje (python)
+========================================
+Puntaje: 85
+
+Facultad: INDUSTRIAL

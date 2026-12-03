@@ -1,0 +1,16 @@
+Corrida de p084_ordenar_columnas (pseint)
+========================================
+Numero (1,1): 5
+Numero (1,2): 2
+Numero (2,1): 1
+Numero (2,2): 9
+Numero (3,1): 3
+Numero (3,2): 4
+
+Ordenado por columnas
+Numero (1,1): 1
+Numero (1,2): 2
+Numero (2,1): 3
+Numero (2,2): 4
+Numero (3,1): 5
+Numero (3,2): 9

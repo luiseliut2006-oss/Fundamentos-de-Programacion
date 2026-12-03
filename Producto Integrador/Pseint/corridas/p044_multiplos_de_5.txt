@@ -1,0 +1,5 @@
+Corrida de p044_multiplos_de_5 (pseint)
+========================================
+Numero: 23
+
+Cantidad: 4

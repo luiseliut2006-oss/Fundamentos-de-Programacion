@@ -1,0 +1,7 @@
+Corrida de p035_dias_del_mes (pseint)
+========================================
+Mes: 2
+Año: 2024
+
+Mes: FEBRERO
+Dias: 29

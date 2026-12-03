@@ -1,0 +1,5 @@
+Corrida de p053_primo_mientras (rust)
+========================================
+Numero: 17
+
+Respuesta: ES PRIMO

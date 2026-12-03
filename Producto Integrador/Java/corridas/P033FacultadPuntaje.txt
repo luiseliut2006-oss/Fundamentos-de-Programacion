@@ -1,0 +1,5 @@
+Corrida de P033FacultadPuntaje (java)
+========================================
+Puntaje: 85
+
+Facultad: INDUSTRIAL

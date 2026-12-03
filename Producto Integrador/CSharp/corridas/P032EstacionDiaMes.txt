@@ -1,0 +1,6 @@
+Corrida de P032EstacionDiaMes (csharp)
+========================================
+Dia: 21
+Mes: 3
+
+Estacion: OTOÑO

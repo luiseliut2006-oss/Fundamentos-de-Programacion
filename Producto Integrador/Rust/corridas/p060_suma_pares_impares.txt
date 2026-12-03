@@ -1,0 +1,6 @@
+Corrida de p060_suma_pares_impares (rust)
+========================================
+Numero: 10
+
+Suma pares: 30
+Suma impares: 25

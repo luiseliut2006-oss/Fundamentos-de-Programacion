@@ -1,0 +1,5 @@
+Corrida de P031CategoriaPromedio (csharp)
+========================================
+Promedio: 16
+
+Categoria: BUENO

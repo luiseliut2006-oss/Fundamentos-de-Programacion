@@ -1,0 +1,5 @@
+Corrida de P050CuboPerfecto (java)
+========================================
+Numero: 153
+
+Resultado: CUBO PERFECTO

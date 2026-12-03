@@ -1,0 +1,5 @@
+Corrida de P053PrimoMientras (csharp)
+========================================
+Numero: 17
+
+Respuesta: ES PRIMO

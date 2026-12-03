@@ -1,0 +1,6 @@
+Corrida de p058_pares_rango_para (python)
+========================================
+Num. Inicial: 3
+Num. Final: 10
+
+Cant. Pares: 3

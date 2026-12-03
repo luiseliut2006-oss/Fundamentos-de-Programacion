@@ -1,0 +1,5 @@
+Corrida de p088_codigo_ascii (python)
+========================================
+Caracter: A
+
+ASCII: 65

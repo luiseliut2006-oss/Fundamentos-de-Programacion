@@ -1,0 +1,5 @@
+Corrida de P062NumeroPerfecto (java)
+========================================
+Numero: 28
+
+Resultado: PERFECTO

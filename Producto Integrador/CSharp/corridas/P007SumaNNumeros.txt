@@ -1,0 +1,5 @@
+Corrida de P007SumaNNumeros (csharp)
+========================================
+Numero: 10
+
+Suma: 55

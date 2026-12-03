@@ -1,0 +1,5 @@
+Corrida de p069_cantidad_primos (rust)
+========================================
+Numero: 20
+
+Cantidad: 8

@@ -1,0 +1,5 @@
+Corrida de p068_primo_para (rust)
+========================================
+Numero: 21
+
+Respuesta: NO ES PRIMO

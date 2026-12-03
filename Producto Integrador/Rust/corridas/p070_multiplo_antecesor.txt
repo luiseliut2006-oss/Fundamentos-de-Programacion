@@ -1,0 +1,6 @@
+Corrida de p070_multiplo_antecesor (rust)
+========================================
+Numero: 21
+Divisor: 3
+
+Respuesta: 18

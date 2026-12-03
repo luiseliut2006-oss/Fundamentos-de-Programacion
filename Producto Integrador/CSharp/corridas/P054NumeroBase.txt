@@ -1,0 +1,6 @@
+Corrida de P054NumeroBase (csharp)
+========================================
+Numero: 1234
+Base: 5
+
+Resultado: BASE CORRECTA

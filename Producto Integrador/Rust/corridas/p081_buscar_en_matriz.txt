@@ -1,0 +1,19 @@
+Corrida de p081_buscar_en_matriz (rust)
+========================================
+Numero (0,0): 1
+Numero (0,1): 2
+Numero (0,2): 3
+Numero (1,0): 4
+Numero (1,1): 5
+Numero (1,2): 6
+Numero (2,0): 7
+Numero (2,1): 8
+Numero (2,2): 9
+Numero (3,0): 10
+Numero (3,1): 11
+Numero (3,2): 12
+Numero a buscar: 8
+
+Respuesta: SI EXISTE
+Posicion 1era Dim.: 2
+Posicion 2da Dim.: 1

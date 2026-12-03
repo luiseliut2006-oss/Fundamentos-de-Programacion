@@ -1,0 +1,5 @@
+Corrida de p013_es_vocal (rust)
+========================================
+Caracter: e
+
+Resultado: ES VOCAL

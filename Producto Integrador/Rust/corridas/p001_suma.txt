@@ -1,0 +1,6 @@
+Corrida de p001_suma (rust)
+========================================
+Numero 1: 15
+Numero 2: 27
+
+Suma: 42

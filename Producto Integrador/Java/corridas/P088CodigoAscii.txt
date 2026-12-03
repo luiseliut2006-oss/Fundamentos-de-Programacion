@@ -1,0 +1,5 @@
+Corrida de P088CodigoAscii (java)
+========================================
+Caracter: A
+
+ASCII: 65

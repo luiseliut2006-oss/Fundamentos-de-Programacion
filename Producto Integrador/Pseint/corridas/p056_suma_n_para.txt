@@ -1,0 +1,5 @@
+Corrida de p056_suma_n_para (pseint)
+========================================
+Numero: 10
+
+Suma: 55

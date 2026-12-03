@@ -1,0 +1,5 @@
+Corrida de p095_espacios_asterisco (rust)
+========================================
+Frase: hola como estas
+
+Frase encriptada: hola*como*estas

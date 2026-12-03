@@ -1,0 +1,5 @@
+Corrida de p098_procedimiento_par_impar (python)
+========================================
+Numero: 7
+
+Resultado: IMPAR

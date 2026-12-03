@@ -1,0 +1,5 @@
+Corrida de p061_cuadrado_impares (python)
+========================================
+Numero: 7
+
+Cuadrado: 49

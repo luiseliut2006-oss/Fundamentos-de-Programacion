@@ -1,0 +1,7 @@
+Corrida de p019_descuento_restaurante (rust)
+========================================
+Consumo: 150
+
+Monto descuento: 30.00
+Impuesto IGV: 22.80
+Importe a pagar: 142.80

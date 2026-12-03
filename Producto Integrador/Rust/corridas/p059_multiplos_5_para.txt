@@ -1,0 +1,5 @@
+Corrida de p059_multiplos_5_para (rust)
+========================================
+Numero: 23
+
+Cantidad: 4

@@ -1,0 +1,5 @@
+Corrida de P015ParImpar (java)
+========================================
+Numero: 7
+
+Resultado: IMPAR

@@ -1,0 +1,6 @@
+Corrida de P058ParesRangoPara (java)
+========================================
+Num. Inicial: 3
+Num. Final: 10
+
+Cant. Pares: 3

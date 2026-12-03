@@ -1,0 +1,6 @@
+Corrida de p003_igv (python)
+========================================
+Valor de venta: 100
+
+IGV: 19.0
+Precio de venta: 119.0

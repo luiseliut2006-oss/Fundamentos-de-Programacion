@@ -1,0 +1,5 @@
+Corrida de p099_funcion_digitos (pseint)
+========================================
+Numero: 98765
+
+Cant. Digitos: 5

@@ -1,0 +1,6 @@
+Corrida de P048NumerosAmigos (csharp)
+========================================
+Numero 1: 220
+Numero 2: 284
+
+Resultado: SON AMIGOS

@@ -1,0 +1,5 @@
+Corrida de P064SumaSerie (csharp)
+========================================
+Numero: 3
+
+Suma: 1.1667

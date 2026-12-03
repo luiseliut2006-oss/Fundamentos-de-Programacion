@@ -1,0 +1,6 @@
+Corrida de p043_pares_en_rango (rust)
+========================================
+Num. Inicial: 3
+Num. Final: 10
+
+Cant. Pares: 3

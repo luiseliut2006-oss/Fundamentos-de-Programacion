@@ -1,0 +1,5 @@
+Corrida de P068PrimoPara (csharp)
+========================================
+Numero: 21
+
+Respuesta: NO ES PRIMO

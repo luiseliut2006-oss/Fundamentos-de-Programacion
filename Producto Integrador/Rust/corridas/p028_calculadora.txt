@@ -1,0 +1,7 @@
+Corrida de p028_calculadora (rust)
+========================================
+Operacion: *
+Numero 1: 6
+Numero 2: 7
+
+Resultado: 42

@@ -1,0 +1,6 @@
+Corrida de P003Igv (java)
+========================================
+Valor de venta: 100
+
+IGV: 19.0
+Precio de venta: 119.0

@@ -1,0 +1,5 @@
+Corrida de p092_codigo_nombre (rust)
+========================================
+Nombre: RICARDO
+
+Codigo: RCO7

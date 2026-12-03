@@ -1,0 +1,5 @@
+Corrida de p052_capicua (pseint)
+========================================
+Numero: 12321
+
+Resultado: ES CAPICUA

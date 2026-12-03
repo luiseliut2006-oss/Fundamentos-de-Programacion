@@ -1,0 +1,5 @@
+Corrida de P056SumaNPara (java)
+========================================
+Numero: 10
+
+Suma: 55

@@ -1,0 +1,6 @@
+Corrida de p005_radicacion (pseint)
+========================================
+a: 27
+n: 3
+
+Radicacion: 3

@@ -1,0 +1,25 @@
+// Problema 58
+// Cantidad de pares en un rango (for)
+import java.util.Scanner;
+
+public class P058ParesRangoPara {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int i, ni, nf, cp = 0;
+
+        System.out.print("Num. Inicial: ");
+        ni = sc.nextInt();
+        System.out.print("Num. Final: ");
+        nf = sc.nextInt();
+
+        ni = ni + 1;
+        nf = nf - 1;
+        for (i = ni; i <= nf; i++) {
+            if (i % 2 == 0)
+                cp += 1;
+        }
+
+        System.out.println();
+        System.out.println("Cant. Pares: " + cp);
+    }
+}

@@ -1,0 +1,5 @@
+Corrida de P029VocalSiSino (csharp)
+========================================
+Letra: u
+
+Resultado: ES VOCAL

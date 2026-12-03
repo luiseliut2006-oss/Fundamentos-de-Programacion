@@ -1,0 +1,5 @@
+Corrida de p014_multiplo_3_y_5 (python)
+========================================
+Numero: 30
+
+Resultado: SI ES MULTIPLO DE 3 Y 5

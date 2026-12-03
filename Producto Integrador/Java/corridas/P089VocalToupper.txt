@@ -1,0 +1,5 @@
+Corrida de P089VocalToupper (java)
+========================================
+Letra: o
+
+Respuesta: ES VOCAL

@@ -1,0 +1,5 @@
+Corrida de p067_factorial (python)
+========================================
+Numero: 5
+
+Factorial: 120

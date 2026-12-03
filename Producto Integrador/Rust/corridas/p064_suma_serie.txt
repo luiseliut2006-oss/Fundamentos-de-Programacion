@@ -1,0 +1,5 @@
+Corrida de p064_suma_serie (rust)
+========================================
+Numero: 3
+
+Suma: 1.1667

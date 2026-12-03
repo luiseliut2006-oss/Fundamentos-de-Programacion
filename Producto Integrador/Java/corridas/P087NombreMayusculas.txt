@@ -1,0 +1,6 @@
+Corrida de P087NombreMayusculas (java)
+========================================
+Nombre: Ricardo
+Apellido: Marcelo
+
+Nombre y Apellido: RICARDO, MARCELO
